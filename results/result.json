@@ -1,0 +1,17 @@
+{
+ "name": "seg_stdc",
+ "group": "SEG",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, mIoU above chance",
+ "metric": "val mIoU",
+ "value": 0.275,
+ "chance": 0.0182,
+ "first10_loss": 0.97622,
+ "last10_loss": 0.30209,
+ "gpu_h": 0.008,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-16 15:23",
+ "notes": "96x320, 5027 train / 2981 val frames; steps 6000; lite re-implementation"
+}
